@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "daisyui";
 
 :root {
   --background: #ffffff;
@@ -19,8 +20,33 @@
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@font-face {
+  font-family: Vazir;
+  src: url("./fonts/Vazirmatn-Regular.ttf");
+}
+
+@font-face {
+  font-family: VazirBlack;
+  src: url("./fonts/Vazir-Black-FD.ttf");
+}
+
+@font-face {
+  font-family: Fredoka;
+  src: url("./fonts/fredoka.ttf");
+}
+
+body{
+  font-family: Vazir;
+}
+
+.text-rtl{
+  direction: rtl;
+}
+
+.farsi{
+  font-family: VazirBlack;
+}
+
+.font-fredoka{
+  font-family: Fredoka;
 }
